@@ -1,8 +1,8 @@
 class Izmac < Formula
   desc "Macintosh Plus emulator"
   homepage "https://github.com/ivanizag/izmac"
-  url "https://github.com/ivanizag/izmac/releases/download/v1.4.0/izmac-macos-universal.tar.gz"
-  sha256 "4f20f5dd8684c0b7a459995a2bc99a6fbbf832a9c8746b78e8f73126ab0b62ba"
+  url "https://github.com/ivanizag/izmac/releases/download/v1.4.1/izmac-macos-universal.tar.gz"
+  sha256 "2689c70c1a6bb010e863c7fd59066fd07dd79c7a02641012355d6cc2eff55c14"
   license "MIT"
 
   def install
