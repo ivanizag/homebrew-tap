@@ -35,6 +35,13 @@ MCZ-1 emulator
 brew install ivanizag/tap/izilogmcz
 ```
 
+## [izlisa](https://github.com/ivanizag/izlisa)
+Apple Lisa 2 emulator
+
+```shell
+brew install ivanizag/tap/izlisa
+```
+
 ## [izmac](https://github.com/ivanizag/izmac)
 Macintosh Plus emulator
 
