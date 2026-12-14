@@ -1,8 +1,8 @@
 class Izlisa < Formula
   desc "Apple Lisa 2 emulator"
   homepage "https://github.com/ivanizag/izlisa"
-  url "https://github.com/ivanizag/izlisa/releases/download/v0.1.0/izlisa-macos-universal.tar.gz"
-  sha256 "1a2c6919fa50f26198a5185eecf5058a982c22111b1fffdbb68dbb17289c4d37"
+  url "https://github.com/ivanizag/izlisa/releases/download/v0.2.0/izlisa-macos-universal.tar.gz"
+  sha256 "4bd06e3c56cede816e7c7c6ae2a28db821356ac2f5934741f942e93add1e7a7a"
   license "MIT"
 
   def install
