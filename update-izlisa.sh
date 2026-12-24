@@ -34,12 +34,14 @@ class Izlisa < Formula
   license "MIT"
 
   def install
-    bin.install "izlisa"
+    bin.install "izlisa", "lisainfo"
   end
 
   test do
     output = shell_output("#{bin}/izlisa -h 2>&1")
     assert_match "Usage of", output
+    output = shell_output("#{bin}/lisainfo -h 2>&1")
+    assert_match "Usage:", output
   end
 end
 EOF
